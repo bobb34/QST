@@ -43,7 +43,7 @@ Our latest release is QST version 3.12.11 on June 20, 2026.
 - Released under GPLv2 only (no license required for commercial use). 
 - The only assesment software under this license.
 
-Another project at GitHub has already begun creating the AI prompts for creation of questions into QST TEXT or QST XML for import and use into QST. This will benefit many users in development of question banks.
+Another project at GitHub https://github.com/AIQST/ai-to-qst-assessment-pipeline has already begun creating the AI prompts for creation of questions into QST TEXT or QST XML for import and use into QST. This will benefit many users in development of question banks.
 
 - We are proud of our contribution to open source assessment/examination and our ability to let you "own your questions" without being locked into one vendors format.
 
