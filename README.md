@@ -6,7 +6,7 @@ QST is the most complete Open Source Assesment Software available with a pedagog
 You can try it at https://qstonline.ca and download it from https://sourceforge.net/projects/qstonline/. 
 
 We no longer maintain a release here.
-<H3>QST: Open Source Universal Assessment Platform</H3>
+<H3>QST: Open Source Universal Assessment Platform - not a full LMS</H3>
 QST is a complete, open source, self-hosted assessment platform built from the ground up to give you full control, multi-tenancy, security, scalability, and flexibility — without sacrificing ease of use or advanced functionality. 
 <P>
 
