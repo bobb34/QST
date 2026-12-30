@@ -3,7 +3,7 @@
 QST is the most complete Open Source Assesment Software available with a pedagogical feature that no others have - Memory/Recall.
 
 <H2>QST is the world's first Enterprise Grade, self-hosted, complete, open source GPLv2, multi-tenant, assessment platform.</H2>
-You can try it at https://qstonline.ca and download it from https://sourceforge.net/projects/qstonline/. 
+You can try it at https://qstonline.ca and download it from there or https://sourceforge.net/projects/qstonline/. 
 
 We no longer maintain a release here.
 <H3>QST: Open Source Universal Assessment Platform - not a full LMS</H3>
@@ -39,7 +39,7 @@ We have just surpassed 26,000 downloads at sourceforge.net .
 
 We do not update this site very regularly. Go to https://sourceforge.net/projects/qstonline/ for updates, new versions or to ask a question.
 
-Our latest release is QST version 3.12.11 on June 20, 2026. 
+Our latest release is QST version 3.12.12 on December 30, 2026. 
 - Released under GPLv2 only (no license required for commercial use). 
 - The only assesment software under this license.
 
