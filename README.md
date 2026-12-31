@@ -2,7 +2,7 @@
 <H1>Why choose QST for you Assessments?</H1>
 QST is the most complete Open Source Assesment Software available with a pedagogical feature that no others have - Memory/Recall.
 
-<H2>QST is the world's first Enterprise Grade, self-hosted, complete, open source GPLv2, multi-tenant, assessment platform.</H2>
+<H2>QST is the world's first Enterprise Grade, self-hosted, complete, open source GPLv2 only, multi-tenant, assessment platform.</H2>
 You can try it at https://qstonline.ca and download it from there or https://sourceforge.net/projects/qstonline/. 
 
 We no longer maintain a release here.
@@ -10,7 +10,8 @@ We no longer maintain a release here.
 QST is a complete, open source, self-hosted assessment platform built from the ground up to give you full control, multi-tenancy, security, scalability, and flexibility — without sacrificing ease of use or advanced functionality. 
 <P>
 
-We have 0 security vulnerabilities in our software. Check that against other offerings, including Learning Management System's with quiz/test abilities.
+Zero known CVEs since 2018 — engineered with a closed, no-API and no-plugin attack surface.
+  Check that against other offerings, including Learning Management System's with quiz/test abilities.
   There is no reliance on "community" to secure our software, we do that ourselves before we release the code.
   
 <H3>When a user takes a QST, you can be certain their mark was not tampered with.</H3>
@@ -35,13 +36,15 @@ At QST our teams mandate is to support this software and create new features (ma
 We provide free email support for installs and scaling.
 We've been doing this since we first posted QST in 2018 and will continue to do so for many, many years to come.
 At sourceforge.net you can see our track record and the work we put into our software.
-We have just surpassed 26,000 downloads at sourceforge.net .
+We have surpassed 26,000 downloads at sourceforge.net .
 
 We do not update this site very regularly. Go to https://sourceforge.net/projects/qstonline/ for updates, new versions or to ask a question.
 
 Our latest release is QST version 3.12.12 on December 30, 2026. 
 - Released under GPLv2 only (no license required for commercial use). 
 - The only assesment software under this license.
+
+A project on here (Gihub) has created a Docker install for those wanting to install it in that manner.
 
 Another project at GitHub https://github.com/AIQST/ai-to-qst-assessment-pipeline has already begun creating the AI prompts for creation of questions into QST TEXT or QST XML for import and use into QST. This will benefit many users in development of question banks.
 
