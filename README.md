@@ -44,7 +44,7 @@ Our latest release is QST version 3.12.12 on December 30, 2026.
 - Released under GPLv2 only (no license required for commercial use). 
 - The only assesment software under this license.
 
-A project on here (Gihub) has created a Docker install for those wanting to install it in that manner.
+A project on here (Gihub) has created a Docker install https://github.com/elquimista/qst-docker for those wanting to install it in that manner.
 
 Another project at GitHub https://github.com/AIQST/ai-to-qst-assessment-pipeline has already begun creating the AI prompts for creation of questions into QST TEXT or QST XML for import and use into QST. This will benefit many users in development of question banks.
 
